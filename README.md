@@ -1,6 +1,6 @@
-# CGS Enterprise Risk Register
+# Enterprise Risk Management System
 
-CGS is an organization-aware enterprise risk-management and business intelligence platform built with Django. It supports risk registers, geopolitical and climate exposure mapping, governance, assurance, incident management, executive reporting, scenario analysis, integrations, and external risk intelligence.
+An organization-aware enterprise risk-management and business intelligence platform built with Django. It supports risk registers, geopolitical and climate exposure mapping, governance, assurance, reporting, scenarios, assets, incidents, integrations, and external risk intelligence.
 
 ## Key capabilities
 
@@ -172,4 +172,4 @@ python manage.py test risks.tests
 
 ## Repository status
 
-The platform is under incremental development. SQLite and console email delivery are suitable for local preview, while PostgreSQL, a persistent secret store, external authentication, production email, and hardened hosting configuration are required before operational deployment.
+The platform is under incremental development. SQLite and console email delivery are suitable for local preview, while PostgreSQL, a persistent secret store, external authentication, production email, and hardened deployment configuration are recommended for production use.
